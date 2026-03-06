@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vasavi Vidya Peeta | ICSE Board School - Magadi</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body class="loading">
+
+    <!-- INTRO ANIMATION SCREEN -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-bg"></div>
+        <div class="intro-content">
+            <div class="pencil-container">
+                <svg class="pencil-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7.127 22.562l-7.127 1.438 1.438-7.128 5.689 5.69zm1.414-1.414l11.228-11.225-5.69-5.692-11.227 11.227 5.689 5.69zm9.768-21.148l-2.816 2.817 5.691 5.691 2.816-2.819-5.691-5.689z"/>
+                </svg>
+            </div>
+            
+            <!-- SVG Drawing VVP -->
+            <div class="svg-text-container">
+                <svg width="300" height="100" viewBox="0 0 300 100" class="draw-text">
+                    <!-- V -->
+                    <path class="text-path" d="M 10 10 L 40 90 L 70 10" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- V -->
+                    <path class="text-path" d="M 100 10 L 130 90 L 160 10" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- P -->
+                    <path class="text-path" d="M 200 90 L 200 10 C 250 10, 250 50, 200 50" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <div class="intro-text">
+                <h1 class="welcome-text">Welcome to Vasavi Vidya Peeta</h1>
+                <p class="subtitle-text">ICSE Board School – Magadi</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="public/logo.jpeg" alt="VVP Logo" class="logo-img">
+                <div class="logo-text">
+                    <span>Vasavi Vidya Peeta</span>
+                    <small>ICSE Board</small>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#admissions">Admissions</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div id="particles-js" class="particles-container"></div>
+            <div class="hero-bg"></div>
+            
+            <!-- Floating Elements Background -->
+            <div class="floating-elements">
+                <i class="fas fa-book float-1"></i>
+                <i class="fas fa-pencil-alt float-2"></i>
+                <i class="fas fa-graduation-cap float-3"></i>
+                <i class="fas fa-microscope float-4"></i>
+                <i class="fas fa-basketball-ball float-5"></i>
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-text-wrapper" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="badge">Magadi's Premier Institution</span>
+                    <h1 class="gsap-hero-title">Welcome to<br><span class="text-gold">Vasavi Vidya Peeta</span></h1>
+                    <p class="gsap-hero-sub">Where academic excellence meets holistic development. Shaping the leaders of tomorrow through quality ICSE education, sports, and character building.</p>
+                    <div class="hero-cta gsap-hero-cta">
+                        <a href="#admissions" class="btn btn-primary btn-lg pulse-animation">
+                            <i class="fas fa-user-graduate"></i> Admissions Open
+                        </a>
+                        <a href="#about" class="btn btn-outline btn-lg">
+                            Discover VVP <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down">
+                <a href="#about">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll to explore</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section-padding bg-light relative">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h5 class="subtitle text-primary">About Our Institution</h5>
+                    <h2>Vision & Mission</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content" data-aos="fade-right">
+                        <h3>Empowering Students for a Changing World</h3>
+                        <p class="lead">At Vasavi Vidya Peeta, we are committed to providing a nurturing environment where every child can discover their true potential.</p>
+                        <p>Our comprehensive ICSE curriculum is designed to foster not just intellectual growth, but also character building, discipline, and leadership skills essential for the 21st century.</p>
+                        
+                        <div class="icon-box-wrapper">
+                            <div class="icon-box">
+                                <div class="icon bg-primary-light text-primary"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <h4>Academic Excellence</h4>
+                                    <p>Rigorous ICSE curriculum ensuring strong foundational knowledge.</p>
+                                </div>
+                            </div>
+                            <div class="icon-box">
+                                <div class="icon bg-gold-light text-gold"><i class="fas fa-users"></i></div>
+                                <div>
+                                    <h4>Character Building</h4>
+                                    <p>Instilling moral values and fostering a strong sense of community.</p>
+                                </div>
+                            </div>
+                            <div class="icon-box">
+                                <div class="icon bg-primary-light text-primary"><i class="fas fa-bullseye"></i></div>
+                                <div>
+                                    <h4>Leadership & Discipline</h4>
+                                    <p>Structured programs including NCC training to build future leaders.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visuals" data-aos="fade-left">
+                        <div class="image-composition">
+                            <img src="assets/vvp_hero.png" alt="Vasavi Vidya Peeta Campus" class="main-img shadow-lg rounded">
+                            <div class="floating-card glass-panel stat-card">
+                                <h3>20+</h3>
+                                <p>Years of Excellence</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAMS SECTION -->
+        <section id="programs" class="section-padding relative programs-section">
+            <div class="container">
+                <div class="section-header text-center text-white" data-aos="fade-up">
+                    <h5 class="subtitle text-gold">Holistic Development</h5>
+                    <h2>Programs & Activities</h2>
+                    <div class="divider center border-gold"></div>
+                    <p class="max-w-700 mx-auto text-gray-300 mt-4">We believe in education beyond the classroom. Our programs ensure complete physical, mental, and social development.</p>
+                </div>
+
+                <div class="programs-grid">
+                    <!-- Card 1 -->
+                    <div class="program-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Digital Learning & Integration</h3>
+                        <p>Empowering students with 21st-century skills through interactive smart classrooms and modern practical labs.</p>
+                        <div class="card-bg" style="background-image: url('public/program1.jpeg');"></div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="program-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card-icon"><i class="fas fa-swimmer"></i></div>
+                        <h3>Sports & Physical Education</h3>
+                        <p>Comprehensive physical development focusing on teamwork, agility, and sportsmanship through expert coaching.</p>
+                        <div class="card-bg" style="background-image: url('public/program2.jpeg');"></div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="program-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="card-icon"><i class="fas fa-music"></i></div>
+                        <h3>Arts & Cultural Programs</h3>
+                        <p>Fostering creativity and emotional intelligence through music, dance, and engaging cultural festivities.</p>
+                        <div class="card-bg" style="background-image: url('public/program3.jpeg');"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FACILITIES SECTION -->
+        <section id="facilities" class="section-padding bg-light overflow-hidden">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h5 class="subtitle text-primary">State-of-the-art Infrastructure</h5>
+                    <h2>Campus Facilities</h2>
+                    <div class="divider center"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Facility 1 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="facility-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h3>Smart Classrooms</h3>
+                            <p>Air-conditioned, digital-enabled classrooms bringing subjects to life through interactive displays and multimedia content.</p>
+                        </div>
+                    </div>
+
+                    <!-- Facility 2 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="facility-icon"><i class="fas fa-flask"></i></div>
+                            <h3>Science & Computer Labs</h3>
+                            <p>Fully equipped Physics, Chemistry, Biology, and advanced Computer laboratories for hands-on practical learning.</p>
+                        </div>
+                    </div>
+
+                    <!-- Facility 3 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="facility-icon"><i class="fas fa-book-open"></i></div>
+                            <h3>Library & Resource Center</h3>
+                            <p>A vast repository of books, journals, and digital resources to cultivate the habit of reading and research.</p>
+                        </div>
+                    </div>
+
+                    <!-- Facility 4 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="facility-icon"><i class="fas fa-futbol"></i></div>
+                            <h3>Sports Grounds</h3>
+                            <p>Extensive outdoor sports grounds and indoor activity halls for comprehensive physical education.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section id="achievements" class="section-padding bg-white overflow-hidden">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h5 class="subtitle text-primary">Pride of VVP</h5>
+                    <h2>Our Achievements</h2>
+                    <div class="divider center"></div>
+                    <p class="max-w-700 mx-auto text-muted mt-4">Vasavi Vidya Peeta focuses on academic excellence and holistic development of students. The institution encourages students to actively participate in curricular and co-curricular activities including sports, cultural programs, leadership activities, and community service. The school promotes moral values, leadership skills, and social responsibility, preparing students to become responsible citizens and confident leaders.</p>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card shadow-lg rounded" data-aos="fade-up" data-aos-delay="100">
+                        <div class="achievement-img-wrapper">
+                            <img src="public/ach1.jpeg" alt="Academic Excellence" class="achievement-img">
+                            <div class="achievement-overlay">
+                                <i class="fas fa-trophy text-gold"></i>
+                            </div>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>Academic Excellence</h3>
+                            <p>Consistently achieving outstanding board results through a rigorous curriculum and dedicated mentorship.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card shadow-lg rounded" data-aos="fade-up" data-aos-delay="200">
+                        <div class="achievement-img-wrapper">
+                            <img src="public/ach2.jpeg" alt="Holistic Development" class="achievement-img">
+                            <div class="achievement-overlay">
+                                <i class="fas fa-medal text-gold"></i>
+                            </div>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>Holistic Development</h3>
+                            <p>Fostering moral values, leadership skills, and social responsibility through active participation in diverse co-curricular activities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADMISSIONS SECTION -->
+        <section id="admissions" class="section-padding split-section text-white relative">
+            <div class="split-bg-image" style="background-image: url('assets/vvp_hero.png');"></div>
+            <div class="split-bg-overlay"></div>
+            
+            <div class="container relative z-10">
+                <div class="admissions-grid">
+                    <div class="admissions-info" data-aos="fade-right">
+                        <span class="badge badge-gold mb-4">Admissions Open 2026-27</span>
+                        <h2>Join the Vasavi Family</h2>
+                        <p class="lead mb-4">We are now accepting applications from Pre-Primary to Class 10.</p>
+                        
+                        <ul class="check-list mb-6">
+                            <li><i class="fas fa-check-circle text-gold"></i> ICSE Curriculum Integrated</li>
+                            <li><i class="fas fa-check-circle text-gold"></i> English Medium Instruction</li>
+                            <li><i class="fas fa-check-circle text-gold"></i> Focus on Individual Attention</li>
+                            <li><i class="fas fa-check-circle text-gold"></i> Merit-based Admissions</li>
+                        </ul>
+                        
+                        <div class="contact-quick">
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt text-gold"></i>
+                                <div>
+                                    <span>Call Admission Office</span>
+                                    <strong>+91 98765 43210</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="admissions-form-wrapper" data-aos="fade-left">
+                        <div class="glass-form-card">
+                            <h3>Admission Inquiry</h3>
+                            <p class="mb-4 text-sm text-gray-300">Fill out this form and our admission counselor will contact you.</p>
+                            
+                            <form id="inquiryForm" class="modern-form">
+                                <div class="form-group">
+                                    <input type="text" id="parentName" required placeholder="Parent's Name">
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="mobile" required placeholder="Mobile Number">
+                                </div>
+                                <div class="form-group">
+                                    <select id="seekingClass" required>
+                                        <option value="" disabled selected>Seeking Admission For Class</option>
+                                        <option value="pre-primary">Pre-Primary (Nursery, LKG, UKG)</option>
+                                        <option value="primary">Primary (Class 1 to 5)</option>
+                                        <option value="middle">Middle (Class 6 to 8)</option>
+                                        <option value="high">High School (Class 9 to 10)</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Submit Inquiry <i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REVIEWS SECTION -->
+        <section id="reviews" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h5 class="subtitle text-primary">Testimonials</h5>
+                    <h2>What Parents Say</h2>
+                    <div class="divider center"></div>
+                </div>
+
+                <div class="reviews-split-grid" data-aos="fade-up">
+                    <div class="review-form-wrapper glass-form-card review-form-light">
+                        <h3 class="text-primary mb-3">Leave a Review</h3>
+                        <p class="text-muted text-sm mb-4">Share your experience at Vasavi Vidya Peeta.</p>
+                        <form id="reviewForm" class="modern-form">
+                            <div class="form-group">
+                                <input type="text" id="reviewerName" required placeholder="Parent / Student Name" class="light-input">
+                            </div>
+                            <div class="form-group">
+                                <select id="reviewRating" required class="light-input">
+                                    <option value="" disabled selected>Select Rating</option>
+                                    <option value="5">⭐⭐⭐⭐⭐ (5 Stars)</option>
+                                    <option value="4">⭐⭐⭐⭐ (4 Stars)</option>
+                                    <option value="3">⭐⭐⭐ (3 Stars)</option>
+                                    <option value="2">⭐⭐ (2 Stars)</option>
+                                    <option value="1">⭐ (1 Star)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="reviewMessage" required placeholder="Write your review here..." rows="4" class="light-input"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Submit Review</button>
+                        </form>
+                    </div>
+
+                    <div class="reviews-display-wrapper">
+                        <!-- Swiper for dashboard reviews (Max 3 shown) -->
+                        <div class="swiper reviewsDashboardSwiper">
+                            <div class="swiper-wrapper" id="dashboard-reviews-container">
+                                <!-- Dynamic Dashboard Reviews -->
+                            </div>
+                            <!-- Removed arrows/pagination to make it cleaner and just smoothly transition between slides if needed -->
+                        </div>
+                        <div class="text-center mt-4">
+                            <button id="seeMoreReviewsBtn" class="btn btn-outline btn-outline-primary">See All Reviews</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ALL REVIEWS MODAL -->
+        <div id="all-reviews-modal" class="review-modal">
+            <div class="review-modal-content">
+                <span class="close-review-modal">&times;</span>
+                <h2 class="text-primary text-center mb-4">All Parents Reviews</h2>
+                <div id="all-reviews-container" class="all-reviews-grid">
+                    <!-- Dynamic All Reviews -->
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & MAP SECTION -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h5 class="subtitle text-primary">Get In Touch</h5>
+                    <h2>Contact Us</h2>
+                    <div class="divider center"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-cards" data-aos="fade-right">
+                        <div class="info-card shadow-sm">
+                            <div class="icon-circle bg-primary-light text-primary">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Location</h3>
+                            <p>Vasavi Vidya Peeta,<br>Magadi Town, Ramanagara District,<br>Karnataka - 562120</p>
+                        </div>
+                        
+                        <div class="info-card shadow-sm">
+                            <div class="icon-circle bg-primary-light text-primary">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3>Call Us</h3>
+                            <p>+91 98765 43210<br>080-1234-5678</p>
+                        </div>
+                        
+                        <div class="info-card shadow-sm">
+                            <div class="icon-circle bg-primary-light text-primary">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Email Us</h3>
+                            <p>info@vasavividyapeeta.edu.in<br>admissions@vasavividyapeeta.edu.in</p>
+                        </div>
+                    </div>
+
+                    <div class="map-container shadow-lg rounded overflow-hidden" data-aos="fade-left">
+                        <!-- Embed Google Maps pointing to Magadi -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62211.53673552278!2d77.19565548325608!3d12.957640324869501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3029f635cde5%3A0xc023f260dc9caae5!2sMagadi%2C%20Karnataka%20562120!5e0!3m2!1sen!2sin!4v1714150536214!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="#" class="logo mb-3" style="text-decoration: none;">
+                    <img src="public/logo.jpeg" alt="VVP Logo" class="logo-img">
+                    <div class="logo-text text-white">
+                        <h2 style="margin-bottom: 0;"><span class="text-gold">VVP</span> Magadi</h2>
+                    </div>
+                </a>
+                <p class="text-gray-400 mb-4">Empowering minds, building character. A premier ICSE institution dedicated to cultivating leaders of tomorrow.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#programs"><i class="fas fa-chevron-right"></i> Programs</a></li>
+                    <li><a href="#facilities"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+                    <li><a href="#admissions"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Curriculum</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Pre-Primary</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Primary</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Middle School</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> High School</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container text-center text-gray-400">
+                <p>&copy; 2026 Vasavi Vidya Peeta, Magadi. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
